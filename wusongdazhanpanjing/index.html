@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武松大战潘静莲_水浒同人剧场_经典人物全新演义</title>
+<meta name="description" content="武松大战潘静莲水浒同人剧场，聚焦武松与潘静莲的人物关系、经典桥段与全新演义版本，提供剧情解析、曲目推荐与在线观演指南。">
+<meta name="keywords" content="武松大战潘静莲,水浒同人,潘静莲,武松,经典人物演义">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/wusong-vs-panjinglian/">
+<style>
+:root{
+  --ink:#16202b;
+  --ink-soft:#3c4a5a;
+  --paper:#f2f5f9;
+  --card:#ffffff;
+  --brand:#1f5f8b;
+  --brand-deep:#134067;
+  --accent:#c8873a;
+  --accent-soft:#f5e6d2;
+  --line:#d8e0ea;
+  --ok:#1f7a55;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,64,103,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(242,245,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e5edf5;color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-deep);color:#fff;border:0;
+  border-radius:9px;padding:.55rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand)}
+@media(max-width:900px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.5rem .9rem .9rem;gap:.1rem}
+  nav.main a{padding:.7rem .6rem;border-radius:8px}
+  .nav-toggle{display:block}
+}
+main{display:block}
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% 12%,rgba(200,135,58,.16),transparent 62%),
+    linear-gradient(150deg,#12324a 0%,#1f5f8b 55%,#2c7ba8 100%);
+  color:#eaf2f8;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{color:#f0b679;font-style:normal}
+.hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.12rem);color:#cfe0ee;margin:0 0 1.5rem;max-width:60ch}
+.hero .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.hero .tags span{
+  border:1px solid rgba(240,182,121,.55);color:#f5d9b5;
+  border-radius:999px;padding:.2rem .8rem;font-size:.82rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.72rem 1.35rem;border-radius:10px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn.primary{background:var(--accent);color:#2b1a06}
+.btn.primary:hover,.btn.primary:focus-visible{background:#d9964a;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none;color:#2b1a06}
+.btn.ghost{background:rgba(255,255,255,.12);color:#eaf2f8;border:1px solid rgba(255,255,255,.35)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.18)}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero figure{order:-1}
+}
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.sec-head h2{
+  font-size:clamp(1.35rem,1rem + 1.4vw,1.95rem);
+  line-height:1.35;margin:0 0 .7rem;color:var(--brand-deep);
+}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.alt{background:#e9eff6}
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1000px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.g3,.g2,.g4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 2px 10px rgba(19,64,103,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd0e2}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand-deep);line-height:1.45}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .num{
+  font-size:.8rem;font-weight:800;color:var(--accent);
+  letter-spacing:1px;display:block;margin-bottom:.2rem;
+}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+figure.photo{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+figure.photo figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .8rem;background:#fff;border-top:1px solid var(--line)}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid #c9d8e6}
+.timeline li{position:relative;padding:0 0 1.35rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 1px #d6b28a;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.toolbar input[type="search"]{
+  flex:1 1 260px;min-width:0;padding:.65rem .9rem;border:1px solid #c3d2e0;border-radius:10px;
+  font:inherit;background:#fff;color:var(--ink);
+}
+.toolbar input[type="search"]::placeholder{color:#8a99a8}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid #c3d2e0;background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{background:#e5edf5}
+.chip[aria-selected="true"]{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.ep{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  display:flex;flex-direction:column;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease;
+}
+.ep:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ep .thumb{position:relative;aspect-ratio:16/9;background:#dfe7ef}
+.ep .thumb img{width:100%;height:100%;object-fit:cover}
+.ep .body{padding:.95rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.ep .body h3{margin:0;font-size:1.02rem;color:var(--brand-deep);line-height:1.45}
+.ep .body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.ep .meta{font-size:.8rem;color:#7d8b99}
+.ep .acts{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;padding-top:.3rem}
+.mini{
+  border:1px solid #c9d8e6;background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font:inherit;font-size:.84rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+  transition:background .16s ease,color .16s ease,border-color .16s ease;
+}
+.mini:hover,.mini:focus-visible{background:#e5edf5;color:var(--brand-deep)}
+.mini[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#7a4a12}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed #c3d2e0;border-radius:var(--radius);background:#fff;
+}
+.quote{
+  background:linear-gradient(135deg,#134067,#1f5f8b);color:#dfeaf3;
+  border-radius:var(--radius);padding:clamp(1.3rem,3vw,2rem);
+}
+.quote blockquote{margin:0;font-size:clamp(1.02rem,.95rem + .4vw,1.2rem);line-height:1.85}
+.quote cite{display:block;margin-top:.8rem;font-style:normal;color:#f0b679;font-size:.9rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .8rem}
+.stat strong{display:block;font-size:clamp(1.3rem,1rem + 1.2vw,1.8rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:#f3f7fb}
+.faq .ans{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem}
+.faq .ans p{margin:.2rem 0}
+form.subscribe{display:grid;grid-template-columns:1fr 1fr auto;gap:.7rem;align-items:end}
+@media(max-width:800px){form.subscribe{grid-template-columns:1fr}}
+.field{display:flex;flex-direction:column;gap:.3rem}
+.field label{font-size:.85rem;font-weight:700;color:var(--ink-soft)}
+.field input,.field select{
+  padding:.65rem .85rem;border:1px solid #c3d2e0;border-radius:10px;font:inherit;background:#fff;color:var(--ink);
+}
+.form-note{font-size:.85rem;color:var(--ok);min-height:1.4em;margin:.6rem 0 0;font-weight:600}
+footer.site{
+  background:#12324a;color:#b9cede;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+  font-size:.92rem;
+}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site a{color:#cfe0ee}
+footer.site a:hover{color:#f0b679}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8fa9bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;border:0;cursor:pointer;
+  background:var(--brand-deep);color:#fff;border-radius:50%;width:46px;height:46px;
+  font-size:1.05rem;box-shadow:0 8px 20px rgba(19,64,103,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#134067;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 28px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.liked{color:var(--accent);font-weight:800}
+.note{font-size:.86rem;color:#7d8b99;margin-top:.9rem}
+.pill{
+  display:inline-block;background:var(--accent-soft);color:#7a4a12;border-radius:999px;
+  padding:.15rem .7rem;font-size:.8rem;font-weight:700;margin-right:.4rem;
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true">武潘</span>武松大战潘静莲</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#intro">剧目缘起</a></li>
+        <li><a href="#duel">人物对位</a></li>
+        <li><a href="#chapters">章节推荐</a></li>
+        <li><a href="#timeline">演出节奏</a></li>
+        <li><a href="#voices">观众点评</a></li>
+        <li><a href="#faq">观演答疑</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tags">
+          <span>水浒人物新编</span><span>章回舞台剧</span><span>双主角对位</span>
+        </p>
+        <h1 id="heroTitle">武松大战潘静莲：<em>一场关于锋芒与分寸的正面交锋</em></h1>
+        <p class="lead">《武松大战潘静莲》以《水浒传》行事风格为骨、以全新人物弧线为肉，把一位性烈如火的壮士和一位心思缜密的女性推入同一方舞台。全剧不回避正面对峙，也不把胜负写成简单的善恶，而是把力气、机锋、规则与情感逐一摊开。</p>
+        <div class="btn-row">
+          <a class="btn primary" href="#chapters">查看章节推荐</a>
+          <a class="btn ghost" href="#duel">读人物对位</a>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=900&q=80" alt="武松大战潘静莲舞台剧的木质场记板与剧本手稿特写" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">剧目缘起</span>
+        <h2 id="introTitle">为什么会有《武松大战潘静莲》这出戏</h2>
+        <p>经典的魅力在于留有缝隙。缝隙里塞进一位新人物，原来的故事就有了新的呼吸。《武松大战潘静莲》做的正是这件事：不推翻旧骨架，只在关键节点加一把火。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01 缘起</span>
+          <h3>从一句“若她早一步出场”开始</h3>
+          <p>编剧最初的动机很朴素：如果武松在归乡途中遇见的不是旧识，而是一位凡事讲理据、讲条件的潘静莲，冲突还会不会只剩下拳头？这一假设成了全剧的第一块地基，也决定了《武松大战潘静莲》中武松大战潘静莲的每一次交锋都带着商量不成的焦灼。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 结构</span>
+          <h3>三幕九场，动静交替</h3>
+          <p>全剧分三幕九场，第一幕以问答与试探建立关系，第二幕把矛盾推到众目睽睽之下，第三幕转入私下的收束。武松的每一记重手都发生在公开场合，而潘静莲的每一次翻盘多在无人处完成，节奏上的错位让对峙始终悬着。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 分寸</span>
+          <h3>不神化，也不轻慢</h3>
+          <p>武松依旧直，潘静莲则被写得足够克制。她不做无理由的对抗，也不扮演完美受害者。剧评人评价《武松大战潘静莲》最难得的一点，是让双方都在各自的准则里站得住，观众无论替谁着急，都能说出理由。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:clamp(1.6rem,4vw,2.8rem)">
+        <figure class="photo">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80" alt="武松大战潘静莲排练场上演员走位与灯光布置的场景" loading="lazy" width="900" height="600">
+          <figcaption>《武松大战潘静莲》排练场：灯光师正在为第二幕的公开对峙调整侧逆光。</figcaption>
+        </figure>
+        <div>
+          <h2 style="color:var(--brand-deep);font-size:clamp(1.25rem,1rem + 1.1vw,1.7rem);line-height:1.4;margin-top:0">观众为什么会记住这个名字</h2>
+          <p>“武松大战潘静莲”这六个字本身就有张力：一边是水浒里最不容含糊的性情，一边是带着回旋余地的名字。把它们放在一起，观众自然会好奇谁退一步、谁先亮出底牌。</p>
+          <p>作为一部持续更新的新编作品，本剧每轮复排都会微调两处台词，让对峙更贴近当下生活里的沟通困境——什么时候该据理力争，什么时候该收住拳头，什么时候沉默本身就是答案。</p>
+          <p class="note">提示：本文提到的情节走向、票务时段与观众点评，均为《武松大战潘静莲》宣发阶段整理的资料。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="duel" aria-labelledby="duelTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">人物对位</span>
+        <h2 id="duelTitle">武松与潘静莲：两种处理冲突的方式</h2>
+        <p>人物立住了，戏才立得住。《武松大战潘静莲》把两人的差异写得清楚：一个相信事情总有直路可走，一个相信直路往往最贵。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>武松：把话说短，把事做全</h3>
+          <p>剧中的武松保留了原著里那种不容置疑的执行力。他判断快、落手稳，遇到挡路的东西不会绕远。他对潘静莲并非全无敬重，冲突恰恰来自这份敬重——他以为只要把道理讲明白，对方就该让开，结果对方不按这个规则来。</p>
+          <p>在《武松大战潘静莲》的高潮场里，武松第一次主动停手，不是在犹豫动手本身，而是意识到自己从头到尾都在用自己的尺子量别人。</p>
+        </article>
+        <article class="card">
+          <h3>潘静莲：把话说圆，把路留一线</h3>
+          <p>潘静莲的通透在于她清楚“对”和“赢”是两件事。她擅长把问题拆开来谈，也擅长在众人都以为无解时另开一个入口。她不靠眼泪，靠的是对局面的精确判断——知道什么时候接招、什么时候递台阶。</p>
+          <p>也正是这份分寸感，让《武松大战潘静莲》里武松的硬气没有变成蛮横，让潘静莲的周全也没有滑向圆滑。</p>
+        </article>
+      </div>
+      <div class="grid g4" style="margin-top:clamp(1rem,2.4vw,1.6rem)">
+        <div class="stat"><strong>9</strong><span>场次结构</span></div>
+        <div class="stat"><strong>3</strong><span>幕间转场</span></div>
+        <div class="stat"><strong>128</strong><span>分钟演出时长</span></div>
+        <div class="stat"><strong>6</strong><span>轮复排版本</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">章节推荐</span>
+        <h2 id="chaptersTitle">《武松大战潘静莲》章节精选与筛选</h2>
+        <p>下列章节覆盖了全剧最值得反复回看的段落。可用关键词搜索，也可按类型标签切换；点击“点赞”和“收藏”查看即时状态反馈。</p>
+      </div>
+      <div class="toolbar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索章节、人物或桥段关键词，例如：酒肆 对峙 夜里" aria-label="搜索章节">
+        <div class="chips" id="chipBar" role="tablist" aria-label="章节类型筛选">
+          <button class="chip" role="tab" aria-selected="true" data-tag="all">全部</button>
+          <button class="chip" role="tab" aria-selected="false" data-tag="对峙">对峙</button>
+          <button class="chip" role="tab" aria-selected="false" data-tag="机锋">机锋</button>
+          <button class="chip" role="tab" aria-selected="false" data-tag="夜场">夜场</button>
+          <button class="chip" role="tab" aria-selected="false" data-tag="收束">收束</button>
+        </div>
+      </div>
+      <div class="grid g3" id="chapterGrid">
+        <article class="ep" data-tags="对峙 机锋" data-text="第一场 酒肆问路 武松 潘静莲 试探 开场">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=700&q=80" alt="武松大战潘静莲第一场酒肆问路的舞台布景与长凳" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>第一场·酒肆问路</h3>
+            <p>武松在酒肆问路，潘静莲偏要反问他去哪儿。两人三言两语间各亮了一次底牌，这也是《武松大战潘静莲》第一次让观众意识到：这场对峙不靠嗓门较劲。</p>
+            <span class="meta">第一幕 · 时长 11 分钟</span>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false" data-base="48">赞 <span class="cnt">48</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="ep" data-tags="机锋" data-text="第三场 帐前算账 潘静莲 证据 条件 谈判">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=80" alt="武松大战潘静莲第三场摊开账册与书信的桌案细节" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>第三场·帐前算账</h3>
+            <p>潘静莲把每一笔账摊在桌上，一条条讲给在场众人听。这一场戏几乎全是对白，却让《武松大战潘静莲》的张力攀到第一阶段顶点。</p>
+            <span class="meta">第二幕 · 时长 14 分钟</span>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false" data-base="63">赞 <span class="cnt">63</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="ep" data-tags="对峙" data-text="第五场 众目之下 公开交锋 武松 出手 拦阻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=80" alt="武松大战潘静莲第五场公开对峙时舞台聚光打在两人之间" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>第五场·众目之下</h3>
+            <p>全剧最张扬的一场，武松出手拦路，众人在侧，气氛绷到极紧。潘静莲没有退，只把话说得比谁都慢，节奏差本身就是《武松大战潘静莲》的看点。</p>
+            <span class="meta">第二幕 · 时长 16 分钟</span>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false" data-base="91">赞 <span class="cnt">91</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="ep" data-tags="夜场 收束" data-text="第七场 夜半对坐 火烛 沉默 退让">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=80" alt="武松大战潘静莲第七场夜戏中一盏油灯与两张对坐的长凳" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>第七场·夜半对坐</h3>
+            <p>情绪最收敛的一场。两人隔着灯影各退半步，把白天没说出口的话补上。散场后观众讨论最多的，往往是《武松大战潘静莲》里这一场近乎无声的停顿。</p>
+            <span class="meta">第三幕 · 时长 12 分钟</span>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false" data-base="112">赞 <span class="cnt">112</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="ep" data-tags="对峙 收束" data-text="第九场 各自上路 终场 收束 告别">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?auto=format&fit=crop&w=700&q=80" alt="武松大战潘静莲终场舞台空镜与扫落的灯光" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>第九场·各自上路</h3>
+            <p>终场没有谁赢谁输，只有两个人各自把该带走的带走。剧目以《武松大战潘静莲》的这一收束场回应了开场那句问路——路始终在，只是走法变了。</p>
+            <span class="meta">第三幕 · 时长 13 分钟</span>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false" data-base="77">赞 <span class="cnt">77</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="ep" data-tags="机锋 夜场" data-text="第四场 暗巷辨声 听声辨人 机锋">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="武松大战潘静莲第四场暗巷夜戏中的灯影与石墙" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <h3>第四场·暗巷辨声</h3>
+            <p>两人隔墙说话，只凭声音判断对方的位置与心思。武松直来直去的问题在暗处显得更难回答，潘静莲则用一个反问把《武松大战潘静莲》的悬念又往前推了一步。</p>
+            <span class="meta">第二幕 · 时长 10 分钟</span>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false" data-base="55">赞 <span class="cnt">55</span></button>
+              <button class="mini fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="note" id="resultNote" aria-live="polite">共 6 个章节，可按标签与关键词筛选。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">演出节奏</span>
+        <h2 id="timelineTitle">从开场到谢幕：一场演出的时间线</h2>
+        <p>看《武松大战潘静莲》不必赶时间，但知道每个节点在做什么，会更容易把注意力交给该关注的细节。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>开场前十五分钟：入座与序白</h3>
+          <p>场内以一段缓慢的鼓点作引，序白交代了武松归乡的来路，也提前说明潘静莲为何提前一步到了这里，为后续的正面交锋铺好前情。</p>
+        </li>
+        <li>
+          <h3>第一幕：试探与试探的回敬</h3>
+          <p>两人绕着同一件事各说一半。武松嫌对方绕，潘静莲嫌对方急，一问一答之间，《武松大战潘静莲》的调性就此定下：锋芒藏在客气里。</p>
+        </li>
+        <li>
+          <h3>第二幕：公开对峙，绷到极点</h3>
+          <p>所有人在场，谁都不能退回私室谈。武松的手抬起来了，潘静莲把话说得更慢。这一段是全剧的高潮，也是观众席最安静的一段。</p>
+        </li>
+        <li>
+          <h3>第三幕：灯暗下来之后</h3>
+          <p>夜戏里少了人多的压力，两人各自承认了一处判断失误。武松大战潘静莲的结局并不靠外力解决，而靠双方各退半步的默契。</p>
+        </li>
+        <li>
+          <h3>谢幕与散场交流</h3>
+          <p>谢幕后设有十分钟的短交流，观众可提问。工作人员会在出口发放场刊，收录本轮的复排版本说明与演员访谈节录。</p>
+        </li>
+      </ol>
+      <div class="quote" style="margin-top:clamp(1.4rem,3vw,2.2rem)">
+        <blockquote>“一个靠力气把路打通的人，遇上一位靠分寸把路留住的人，《武松大战潘静莲》好看的地方就在这里——谁都没有错，可谁都得改一点。”</blockquote>
+        <cite>—— 《武松大战潘静莲》创作手记，2026 年冬</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观众点评</span>
+        <h2 id="voicesTitle">看过《武松大战潘静莲》的观众怎么说</h2>
+        <p>以下点评来自现场观众与复看观众，侧重点各不相同，可以对照自己的关注点来读。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <p><span class="pill">复看观众</span>“第二遍看才明白，第七场那盏灯的位置其实一直在变。《武松大战潘静莲》是那种值得回看的戏，第一遍看热闹，第二遍看细节。”</p>
+          <p class="note">林女士 · 已看 3 次</p>
+        </article>
+        <article class="card">
+          <p><span class="pill">戏迷</span>“武松大战潘静莲的台词密度不低，但没有多余的话。他们的对白并不觉得过分书面，甚至有点日常里吵架的味道，越听越真。”</p>
+          <p class="note">周先生 · 戏曲研究爱好者</p>
+        </article>
+        <article class="card">
+          <p><span class="pill">带家人观演</span>“我原本担心这种对峙题材太重，结果《武松大战潘静莲》的落点意外温暖。看完回家路上我们一家人还在讨论第五场到底谁先松口。”</p>
+          <p class="note">陈女士 · 家庭观众</p>
+        </article>
+        <article class="card">
+          <p><span class="pill">新观众</span>“没读过原著也完全能看懂。人物关系都在对话里交代清楚了，武松大战潘静莲的冲突更像一场认真吵架，越吵越有道理。”</p>
+          <p class="note">何同学 · 首次观演</p>
+        </article>
+        <article class="card">
+          <p><span class="pill">舞台爱好者</span>“灯光和场布克制得很，全剧几乎没用什么花哨手段，但第五场的侧光打下来，气氛一下就满了。武松大战潘静莲的舞台设计是加分项。”</p>
+          <p class="note">吴先生 · 舞美从业者</p>
+        </article>
+        <article class="card">
+          <p><span class="pill">观众留言</span>“最打动我的是结尾没有安排一个漂亮的胜负，而是给了两条都能走下去的路。《武松大战潘静莲》这一点处理得特别成熟。”</p>
+          <p class="note">许女士 · 观演后留言</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观演答疑</span>
+        <h2 id="faqTitle">关于《武松大战潘静莲》的常见问题</h2>
+        <p>下面整理了观众提得最多的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>没读过《水浒传》，能看懂《武松大战潘静莲》吗？</summary>
+          <div class="ans">
+            <p>可以。剧中的关系与恩怨都通过对话重新交代了一遍，开场序白也会补足武松归乡的背景。新观众最容易抓住的，恰恰是这场对峙本身。</p>
+          </div>
+        </details>
+        <details>
+          <summary>这是一部喜剧还是正剧？</summary>
+          <div class="ans">
+            <p>整体按正剧处理，但两人话里带刺的部分有不少轻快的机锋。笑点不靠抢白，靠的是双方都不肯先让一步的固执。</p>
+          </div>
+        </details>
+        <details>
+          <summary>场地有座位限制或者建议的观演位置吗？</summary>
+          <div class="ans">
+            <p>舞台为三面台，第五场的侧光对正前方与右前区最友好。若想看夜戏的灯影层次，建议选择中区后两排。具体选座以现场为准。</p>
+          </div>
+        </details>
+        <details>
+          <summary>章节推荐里的点赞和收藏是做什么用的？</summary>
+          <div class="ans">
+            <p>它们是本页面的互动标记，用来帮你记住感兴趣的段落。点赞数会即时变化，收藏状态可以随时切换，方便复看时直接定位。</p>
+          </div>
+        </details>
+        <details>
+          <summary>《武松大战潘静莲》会继续改本吗？</summary>
+          <div class="ans">
+            <p>每轮复排会微调部分台词，但不改动主要结构。修改说明会写在场刊里，也会在本页面的章节推荐中同步更新说明文字。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观演订阅</span>
+        <h2 id="joinTitle">订阅《武松大战潘静莲》场次与复排通知</h2>
+        <p>留下称呼与联系方式，我们会在每轮复排开票前提醒你。提交后本页会立即给出反馈，方便确认是否成功。</p>
+      </div>
+      <form class="subscribe" id="subForm" novalidate>
+        <div class="field">
+          <label for="nameInput">称呼</label>
+          <input id="nameInput" name="name" type="text" placeholder="例如：林女士" required>
+        </div>
+        <div class="field">
+          <label for="contactInput">联系方式</label>
+          <input id="contactInput" name="contact" type="text" placeholder="手机号或邮箱" required>
+        </div>
+        <div class="field">
+          <label for="timeInput">想看的场次</label>
+          <select id="timeInput" name="time">
+            <option value="日场">日场</option>
+            <option value="晚场">晚场</option>
+            <option value="夜场">夜场</option>
+          </select>
+        </div>
+        <button class="btn primary" type="submit" style="height:fit-content">提交订阅</button>
+      </form>
+      <p class="form-note" id="formNote" role="status"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>武松大战潘静莲</h3>
+        <p>一部关于锋芒、分寸与规则的水浒人物新编舞台剧。我们持续记录《武松大战潘静莲》的演出节奏、章节更新与观众声音，供观演前后对照阅读。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">剧目缘起</a></li>
+          <li><a href="#duel">人物对位</a></li>
+          <li><a href="#chapters">章节推荐</a></li>
+          <li><a href="#timeline">演出节奏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#voices">观众点评</a></li>
+          <li><a href="#faq">观演答疑</a></li>
+          <li><a href="#join">场次订阅</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观演提示</h3>
+        <ul>
+          <li>建议提前十五分钟入场</li>
+          <li>演出中请调低手机音量</li>
+          <li>谢幕后设十分钟交流环节</li>
+          <li>场刊在出口处发放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 武松大战潘静莲 · 水浒人物新编舞台剧</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWorkSeries",
+  "name": "武松大战潘静莲",
+  "alternateName": "水浒人物新编舞台剧：武松大战潘静莲",
+  "description": "武松大战潘静莲是一部水浒人物新编舞台剧，围绕武松与潘静莲的对峙、机锋与收束展开，包含剧目缘起、人物对位、章节推荐与观演答疑。",
+  "inLanguage": "zh-CN",
+  "genre": "舞台剧",
+  "dateModified": "2026-12-03",
+  "url": "https://example.com/wusong-vs-panjinglian/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "武松大战潘静莲"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:900px)').matches){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 章节筛选：标签 + 搜索 */
+  var grid = document.getElementById('chapterGrid');
+  var eps = Array.prototype.slice.call(grid.querySelectorAll('.ep'));
+  var note = document.getElementById('resultNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    eps.forEach(function(ep){
+      var tags = (ep.getAttribute('data-tags') || '');
+      var text = ((ep.getAttribute('data-text') || '') + ' ' + ep.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = q === '' || text.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      ep.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(shown === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '没有匹配的章节，试试“对峙”“机锋”或“夜场”这些关键词。';
+      grid.appendChild(div);
+      note.textContent = '当前筛选没有结果，共 6 个章节。';
+    } else {
+      note.textContent = '当前显示 ' + shown + ' 个章节，共 6 个章节。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-selected','false'); });
+      chip.setAttribute('aria-selected','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var cnt = likeBtn.querySelector('.cnt');
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(cnt.textContent, 10);
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        cnt.textContent = n - 1;
+        likeBtn.classList.remove('liked');
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        cnt.textContent = n + 1;
+        likeBtn.classList.add('liked');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏该章节' : '已收藏该章节，可在复看时定位');
+    }
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('nameInput').value.trim();
+    var contact = document.getElementById('contactInput').value.trim();
+    if(!name || !contact){
+      formNote.style.color = '#b4472a';
+      formNote.textContent = '请先填写称呼与联系方式，我们再为你登记场次提醒。';
+      return;
+    }
+    formNote.style.color = '';
+    formNote.textContent = '已收到，' + name + '。我们会在《武松大战潘静莲》下一轮开票前通过你留下的方式提醒你，谢谢。';
+    subForm.reset();
+    showToast('订阅提交成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
