@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空丶天美_星空摄影与天文观测_天美影像工作室</title>
+<meta name="description" content="星空丶天美是专注星空摄影、天文观测与影像创作的品牌工作室，提供深空成像、银河拍摄、器材评测与观星活动策划服务。">
+<meta name="keywords" content="星空丶天美,星空摄影,天文观测,深空成像,银河拍摄,天美影像">
+<link rel="canonical" href="https://www.xingkongtianmei.example/">
+<style>
+:root{
+  --ink:#101826;
+  --ink-2:#1c2536;
+  --blue:#20386b;
+  --blue-soft:#3d5a9c;
+  --gold:#d8a24a;
+  --gold-soft:#f2d9a8;
+  --paper:#f4f6fb;
+  --line:rgba(16,24,38,.12);
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(16,24,38,.12);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--ink);padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.06em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:radial-gradient(circle at 30% 28%,#5b7fd0 0%,var(--blue) 55%,#0d1a35 100%);
+  display:grid;place-items:center;color:var(--gold-soft);font-size:1.1rem;flex:0 0 auto;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.28em;color:var(--blue-soft);font-weight:600}
+.nav-toggle{
+  display:none;background:var(--blue);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:#16294f}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap;align-items:center}
+.main-nav a{
+  display:inline-block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;font-weight:600;
+  color:var(--ink-2);transition:.2s;
+}
+.main-nav a:hover{background:rgba(32,56,107,.09);color:var(--blue)}
+.main-nav a.active{background:var(--blue);color:#fff}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#eef1f8;border:1px solid var(--line);border-radius:10px;padding:.3rem .5rem}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;width:clamp(90px,16vw,170px);outline:none;color:var(--ink);
+}
+.search-box button{border:0;background:var(--gold);color:#3a2a08;font-weight:700;font-size:.8rem;border-radius:7px;padding:.32rem .6rem;cursor:pointer}
+.search-box button:hover{background:#c08f39}
+
+/* hero */
+.hero{
+  position:relative;color:#eef2fb;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 78% 12%,rgba(61,90,156,.62),transparent 62%),
+    radial-gradient(760px 460px at 12% 88%,rgba(216,162,74,.22),transparent 65%),
+    linear-gradient(160deg,#0b1424 0%,#152238 46%,#0d1729 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(1.2px 1.2px at 12% 22%,#fff 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 34% 68%,#ffe9c0 50%,transparent 51%),
+    radial-gradient(1px 1px at 58% 18%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 76% 54%,#cfe0ff 50%,transparent 51%),
+    radial-gradient(1px 1px at 88% 32%,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 24% 88%,#fff 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 67% 82%,#ffe9c0 50%,transparent 51%);
+  opacity:.75;pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,7vw,5.4rem) 0}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:.5rem;color:var(--gold-soft);font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1rem}
+.hero .eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.2rem);margin-bottom:.7rem}
+.hero h1 span{color:var(--gold-soft)}
+.hero p.lead{color:#c8d4ea;max-width:46ch;font-size:clamp(.98rem,1.2vw,1.1rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.35rem;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--gold);color:#372707;box-shadow:0 10px 24px rgba(216,162,74,.32)}
+.btn-primary:hover{background:#e6b463}
+.btn-ghost{background:rgba(255,255,255,.08);color:#f0f4ff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.4rem}
+.hero-stats b{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--gold-soft)}
+.hero-stats span{font-size:.8rem;color:#a9b9d6}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(9,16,29,.78);backdrop-filter:blur(6px);
+  color:#e9f0ff;border-radius:12px;padding:.55rem .85rem;font-size:.78rem;border:1px solid rgba(255,255,255,.18);
+}
+
+/* section base */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head .tag{color:var(--blue-soft);font-weight:800;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);margin-top:.35rem}
+.section-head p{color:#465269;margin-bottom:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(32,56,107,.3)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.06rem;margin-bottom:.4rem}
+.card p{color:#4a5568;font-size:.92rem;margin-bottom:.9rem}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.8rem;color:#67718a}
+.chip{
+  display:inline-block;background:rgba(61,90,156,.12);color:var(--blue);border-radius:999px;
+  padding:.16rem .62rem;font-size:.74rem;font-weight:700;
+}
+.chip.gold{background:rgba(216,162,74,.2);color:#7a5514}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f7f9fd;color:var(--ink-2);border-radius:9px;
+  padding:.36rem .68rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{background:#eaf0fb;border-color:rgba(32,56,107,.35)}
+.mini-btn.liked{background:#fde7ea;border-color:#e5a2ac;color:#a52a3d}
+.mini-btn.saved{background:#eaf2ff;border-color:#9db4e4;color:#1f3a70}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.filter-btn:hover{border-color:var(--blue-soft);color:var(--blue)}
+.filter-btn.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:#556079;text-align:center}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.45rem,2.6vw,2rem)}
+.checklist li{display:flex;gap:.6rem;margin-bottom:.6rem;color:#3f4a5f;font-size:.95rem}
+.checklist li::before{content:"✦";color:var(--gold);font-weight:700;flex:0 0 auto}
+
+/* timeline */
+.timeline{position:relative;display:grid;gap:1.1rem;padding-left:1.6rem;border-left:2px solid rgba(32,56,107,.2)}
+.timeline-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:1.4rem;width:12px;height:12px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 4px rgba(216,162,74,.24);
+}
+.timeline-item h3{font-size:1rem;margin-bottom:.25rem}
+.timeline-item time{font-size:.78rem;color:var(--blue-soft);font-weight:700}
+.timeline-item p{font-size:.92rem;color:#4a5568;margin:.35rem 0 0}
+
+/* stats band */
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:linear-gradient(160deg,#16233c,#0e1a2e);color:#e7eefc;border-radius:var(--radius);
+  padding:1.35rem 1.2rem;border:1px solid rgba(255,255,255,.1);
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--gold-soft);line-height:1.2}
+.stat span{font-size:.85rem;color:#a8b8d6}
+.stat p{font-size:.82rem;color:#8fa1c1;margin:.45rem 0 0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font:inherit;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f9ff}
+.faq-q .icon{color:var(--blue-soft);font-size:1.15rem;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:#4a5568;margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(150deg,#12203a,#20386b 62%,#16294a);color:#eaf1ff;border-radius:22px;
+  padding:clamp(1.8rem,5vw,3.2rem);display:grid;grid-template-columns:1.25fr .75fr;gap:1.8rem;align-items:center;
+  border:1px solid rgba(255,255,255,.12);
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+.cta p{color:#c3d1ea;margin-bottom:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;border-radius:11px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.08);
+  color:#fff;padding:.72rem .95rem;font:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#a7b8d6}
+.cta-form button{border:0;border-radius:11px;background:var(--gold);color:#372707;font-weight:800;padding:.72rem 1.2rem;cursor:pointer;transition:.18s}
+.cta-form button:hover{background:#e6b463}
+.form-note{font-size:.78rem;color:#9fb2d4;margin-top:.7rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0d1627;color:#b9c6df;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer a{color:#b9c6df;font-size:.88rem;display:inline-block;padding:.18rem 0;transition:.18s}
+.site-footer a:hover{color:var(--gold-soft)}
+.site-footer p{font-size:.88rem;color:#93a3c0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.8rem;color:#7e8ea9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast / modal / top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,18px);opacity:0;pointer-events:none;
+  background:rgba(16,24,38,.94);color:#f2f6ff;padding:.7rem 1.15rem;border-radius:11px;font-size:.88rem;
+  border:1px solid rgba(255,255,255,.18);z-index:120;transition:.28s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,15,26,.62);display:none;place-items:center;z-index:110;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem 1.5rem 1.3rem;position:relative;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:.6}to{transform:scale(1);opacity:1}}
+.modal-card h3{font-size:1.1rem;margin-bottom:.5rem}
+.modal-card p{font-size:.9rem;color:#4a5568}
+.modal-close{
+  position:absolute;right:.7rem;top:.55rem;border:0;background:#eef1f8;border-radius:9px;width:32px;height:32px;
+  font-size:1.05rem;cursor:pointer;color:#33405a;
+}
+.modal-close:hover{background:#e2e8f5}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;border:0;border-radius:12px;width:44px;height:44px;cursor:pointer;
+  background:var(--blue);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(32,56,107,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#16294f}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.1rem 1rem;box-shadow:0 16px 30px rgba(16,24,38,.12);
+  }
+  .site-header{position:sticky}
+  .header-inner{position:relative;flex-wrap:nowrap}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{display:block;padding:.62rem .7rem}
+  .search-box input{width:clamp(70px,24vw,130px)}
+}
+@media (max-width:768px){
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .stats-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .logo small{display:none}
+  .header-tools .search-box input{width:64px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.xingkongtianmei.example/#org",
+      "name":"星空丶天美",
+      "alternateName":"星空丶天美影像工作室",
+      "url":"https://www.xingkongtianmei.example/",
+      "description":"星空丶天美专注星空摄影、天文观测与深空成像，提供银河拍摄、器材评测与观星活动策划。",
+      "areaServed":"中国",
+      "knowsAbout":["星空摄影","天文观测","深空成像","银河拍摄","星野摄影","望远镜评测"]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.xingkongtianmei.example/#site",
+      "url":"https://www.xingkongtianmei.example/",
+      "name":"星空丶天美",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.xingkongtianmei.example/#org"},
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.xingkongtianmei.example/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星空丶天美 首页">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span>星空丶天美<small>XINGKONG TIANMEI</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a class="active" href="#top">首页</a></li>
+        <li><a href="#works">作品专栏</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#gear">器材观测</a></li>
+        <li><a href="#news">星讯动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约联系</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品与星讯</label>
+        <input id="siteSearch" type="search" placeholder="搜索作品 / 星讯" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">星空摄影 · 天文观测 · 深空成像</span>
+        <h1>与<span>星空丶天美</span>一起，记录银河深处的微光</h1>
+        <p class="lead">星空丶天美是一支长期驻扎暗夜保护区的影像团队，专注于星空摄影、天文观测与深空成像创作。我们用长曝光与赤道仪，把肉眼看不见的星云、星团与银河尘埃，变成可被反复凝视的画面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品专栏</a>
+          <a class="btn btn-ghost" href="#contact">预约观星活动</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,800+</b><span>累计拍摄之夜</span></div>
+          <div><b>42</b><span>合作暗夜观测点</span></div>
+          <div><b>9.8 万</b><span>星空影像总收藏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1200&q=70" alt="星空丶天美团队在高海拔暗夜观测点拍摄的银河与山谷星空全景" loading="lazy" width="1200" height="900">
+        <figcaption class="hero-badge">拍摄地：川西高原暗夜保护区 · 30 秒长曝光</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Works</span>
+        <h2>作品专栏：星空丶天美近期影像与观测项目</h2>
+        <p>下面这些项目来自星空丶天美的长期拍摄计划，涵盖银河地景、深空天体与行星观测三类方向。可以用标签筛选你想看的内容，也可以为喜欢的作品点赞或收藏。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="filter-btn active" data-filter="all">全部作品</button>
+        <button class="filter-btn" data-filter="milky">银河地景</button>
+        <button class="filter-btn" data-filter="deepsky">深空成像</button>
+        <button class="filter-btn" data-filter="planet">行星观测</button>
+        <button class="filter-btn" data-filter="gear">器材记录</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="milky" data-keywords="银河 银河地景 星空摄影 高原">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="星空丶天美在高原湖边拍摄的银河拱桥与水面倒影" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">银河地景</span>
+            <h3>银河拱桥与高原湖面倒影</h3>
+            <p>盛夏午夜的低湿度窗口，星空丶天美用 14mm 超广角连续拍摄 12 张，拼接成完整银河拱桥，湖面的微弱倒影保留了银心的暖色尘埃。</p>
+            <div class="meta"><span>2026 年 7 月</span><span>收藏 1,236</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="128">♥ 点赞 128</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="deepsky" data-keywords="深空成像 星云 赤道仪 后期">
+          <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=800&q=70" alt="星空丶天美深空成像项目中记录的红蓝星云细节与密集星场" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">深空成像</span>
+            <h3>四小时累积的红蓝星云细节</h3>
+            <p>以 200mm 焦段搭配赤道仪导星，星空丶天美累积 240 分钟曝光，红通道与蓝通道分开叠加，让星云的边缘结构在后期获得更克制的层次。</p>
+            <div class="meta"><span>2026 年 9 月</span><span>收藏 867</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="92">♥ 点赞 92</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="planet" data-keywords="行星观测 望远镜 木星 视宁度">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="星空丶天美使用高倍望远镜观测记录的木星条纹与卫星位置" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip gold">行星观测</span>
+            <h3>木星条纹与卫星位置的连续记录</h3>
+            <p>视宁度稳定的一小时里，星空丶天美以每秒 60 帧拍摄，挑选清晰帧做叠加，木星两条主云带与四颗伽利略卫星的位置关系一目了然。</p>
+            <div class="meta"><span>2026 年 10 月</span><span>收藏 654</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="76">♥ 点赞 76</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear" data-keywords="器材 评测 跟踪仪 星空摄影">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="星空丶天美评测现场摆放的星空跟踪仪与相机镜头组合" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">器材记录</span>
+            <h3>轻量跟踪仪的长曝光兼容性实测</h3>
+            <p>星空丶天美在连续六个夜晚测试三款轻量跟踪仪的极轴校准效率与漂移曲线，重点记录不同镜头重量下的可用曝光时长。</p>
+            <div class="meta"><span>2026 年 8 月</span><span>收藏 512</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="64">♥ 点赞 64</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="milky" data-keywords="星空 银河 沙漠 星野摄影">
+          <img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?auto=format&fit=crop&w=800&q=70" alt="星空丶天美在沙漠腹地拍摄的银河与沙丘轮廓" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">银河地景</span>
+            <h3>沙漠腹地的银河与沙丘轮廓</h3>
+            <p>无月夜与洁净空气带来极佳的暗夜条件，星空丶天美借助低角度补光，让沙丘的轮廓与银河高度形成稳定的画面平衡。</p>
+            <div class="meta"><span>2026 年 6 月</span><span>收藏 733</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="88">♥ 点赞 88</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="deepsky" data-keywords="星团 深空 天文观测 堆栈">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="星空丶天美深空观测中拍摄的球状星团与外围疏散星" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">深空成像</span>
+            <h3>球状星团的分辨率边界实验</h3>
+            <p>星空丶天美以不同增益与曝光组合反复拍摄同一目标，观察星团核心区在堆栈后的可分辨程度，形成一套面向初学者的参数建议。</p>
+            <div class="meta"><span>2026 年 11 月</span><span>收藏 405</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="57">♥ 点赞 57</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的作品，试试其它标签或更换关键词。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1532693322450-2cb5c511067d?auto=format&fit=crop&w=1000&q=70" alt="星空丶天美团队在夜间野外架设观测设备的工作场景" loading="lazy" width="1000" height="800">
+        </figure>
+        <div>
+          <h2>品牌故事：星空丶天美如何在暗夜里工作</h2>
+          <p>星空丶天美并不把星空摄影简单理解为一次旅行记录。我们更在意一套稳定的工作方法：提前查阅月相与云量、确认光污染等级、校准极轴、按目标特性选择曝光策略，最后在后期阶段克制地处理色彩与噪点。</p>
+          <ul class="checklist">
+            <li>观测前：完成云量、视宁度、气辉与月相的逐项评估。</li>
+            <li>拍摄中：记录每张曝光的暗场、平场与偏置，保证堆栈一致。</li>
+            <li>后期里：优先恢复星点与星云边缘，避免过度拉伸与伪色。</li>
+            <li>活动中：把观测流程完整讲给参与者，让经验可以复制。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats-band" style="margin-top:2.4rem">
+        <div class="stat"><b>18</b><span>核心团队成员</span><p>覆盖拍摄、后期、观测指导与器材测试</p></div>
+        <div class="stat"><b>36 幅</b><span>年度精选作品</span><p>来自星空丶天美年度影像计划</p></div>
+        <div class="stat"><b>24 场</b><span>年度观星活动</span><p>面向零基础爱好者与深度观测者</p></div>
+        <div class="stat"><b>4.9 / 5</b><span>参与者评分</span><p>基于近期活动的匿名反馈统计</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gear">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Gear &amp; Sky</span>
+        <h2>器材观测：星空丶天美常用配置与选型思路</h2>
+        <p>器材不是目的，而是让观测目标被稳定记录的工具。下面整理了星空丶天美在不同任务下的搭配逻辑，帮助你在预算范围内找到更合适的组合。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?auto=format&fit=crop&w=900&q=70" alt="星空丶天美广角星野拍摄所用的相机与三脚架组合" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="chip">广角星野</span>
+            <h3>银河地景的三脚架方案</h3>
+            <p>在风速不稳定的高原地带，星空丶天美优先选择阻尼适中、锁紧可靠的三脚架，搭配 14mm 至 20mm 广角镜头，以 15 到 25 秒曝光换取更多星点细节。必要时使用轻量跟踪仪，把曝光延长到 60 秒仍能保持星点圆整。</p>
+            <div class="meta"><span>推荐场景：银河拱桥、星轨、地景结合</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="星空丶天美深空成像中使用的赤道仪与导星设备" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="chip">深空成像</span>
+            <h3>长焦与赤道仪的精度组合</h3>
+            <p>深空成像对跟踪精度的要求更高。星空丶天美通常以中长焦镜头或小型折射望远镜配合赤道仪与导星相机，单张曝光控制在 120 至 300 秒，累积数小时后，星云与星团的层次会比单张照片明显清晰。</p>
+            <div class="meta"><span>推荐场景：星云、星系、球状星团</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506443432602-ac2fcd6f54e0?auto=format&fit=crop&w=900&q=70" alt="星空丶天美行星观测中使用的望远镜与行星相机" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="chip">行星观测</span>
+            <h3>行星高倍成像的稳定性优先</h3>
+            <p>行星观测的关键是视宁度与热平衡。星空丶天美会提前把望远镜放在室外适应温度，选择高帧率拍摄，再从数百帧里挑选最清晰的部分叠加，木星条纹、土星环与月面环形山都能获得更干净的层次。</p>
+            <div class="meta"><span>推荐场景：木星、土星、月面细节</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="星空丶天美在夜间野外记录观测参数的工作照" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="chip">观测流程</span>
+            <h3>一份可执行的夜间观测清单</h3>
+            <p>从检查电池与存储卡，到记录温度、湿度与暗场参数，星空丶天美要求每一次出勤都留下完整记录。这样做的好处是，同一目标在不同季节、不同地点的对比会变得有意义，经验也能被团队共享。</p>
+            <div class="meta"><span>推荐场景：团队协作、长期项目</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Journal</span>
+        <h2>星讯动态：星空丶天美的观测手记与活动记录</h2>
+        <p>这里记录星空丶天美近期的观测窗口、活动安排与影像计划，方便你了解下一次适合出发的时间。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季星空窗口开启：双子座与猎户座进入最佳观测期</h3>
+          <p>星空丶天美将在本月开启冬季长时观测计划，重点记录猎户座区域与双子座的星团细节。夜间气温下降明显，建议参与者准备防寒装备并预留设备预热时间。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>暗夜保护区合作升级，新增两处低光害观测点</h3>
+          <p>星空丶天美与两处高海拔观测点完成合作，新增的点位距离城市光源更远，天顶极限星等表现更稳定，适合深空成像与星野拍摄的长时间作业。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-26">2026 年 10 月 26 日</time>
+          <h3>行星观测夜顺利完成，木星高倍影像进入后期阶段</h3>
+          <p>本次观测夜的视宁度表现超出预期，星空丶天美在短时间内拿到了足量清晰帧，目前正在进行色彩校准与细节锐化，成片将在作品专栏中更新。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-09-14">2026 年 9 月 14 日</time>
+          <h3>秋季银河题材收官，团队进入暗场整理周期</h3>
+          <p>随着银心在夜空中逐渐西沉，星空丶天美的秋季银河拍摄告一段落。接下来一段时间，团队会把重点放在素材整理、星迷堆栈与参数复盘上。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-08-07">2026 年 8 月 7 日</time>
+          <h3>器材实测报告发布：轻量跟踪仪在长曝光下的表现</h3>
+          <p>星空丶天美完成了三轮器材实测，覆盖不同镜头重量与极轴校准方式，报告已在器材观测栏目中整理发布，供准备入门深空拍摄的爱好者参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答：关于星空丶天美与星空摄影的疑问</h2>
+        <p>如果你正准备开始第一次星空拍摄，或者想参加星空丶天美的观星活动，下面这些问题也许会帮到你。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">完全没有天文基础，可以参加星空丶天美的观星活动吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。活动会从认识星图与望远镜开始，逐步讲到曝光参数与极轴校准。星空丶天美的带队老师会在现场逐步演示，参与者只需要带上保暖衣物和记录工具即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机能拍出银河吗？星空丶天美有什么建议？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在光污染较低的暗夜环境下，部分手机的专业模式可以记录银河轮廓。建议使用小支架固定、手动设置较长曝光并适当提高感光度，同时避免在曝光过程中触碰机身，成片后期再用降噪工具处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">星空丶天美的深空成像项目需要哪些设备基础？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>入门级深空成像可以从相机加中长焦镜头与赤道仪开始，熟悉导星与堆栈流程后再升级。星空丶天美建议先固定一套流程反复练习，稳定之后再考虑更高精度的器材。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品可以用于教学或分享吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品专栏中的影像欢迎在注明来源的前提下用于非商业分享。若用于课程教学、展览或商业用途，请通过页面下方的联系方式与星空丶天美取得授权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到多云天气，活动会如何调整？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>星空丶天美会在活动前评估云量变化，若条件不满足观测要求，会优先调整观测目标或顺延日期，并在活动群内提前通知，避免参与者在无效的天气下长时间等待。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>预约星空丶天美的观星与拍摄活动</h2>
+          <p>留下你的邮箱，我们会发送下一次暗夜观测窗口的时间表、装备清单与行前提示。你也可以点击右侧按钮复制本页链接，方便分享给同行的朋友。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <label for="email" class="sr-only" style="position:absolute;left:-9999px">邮箱</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" required>
+            <button type="submit">订阅通知</button>
+          </form>
+          <p class="form-note" id="formNote"></p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem">
+            <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制页面链接</button>
+            <button class="btn btn-ghost" type="button" id="openModalBtn">查看团队信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星空丶天美</h4>
+        <p>星空丶天美专注星空摄影、天文观测与深空成像，用稳定的方法记录暗夜里的细节，让更多人看到银河与星云的真实样貌。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品专栏</a></li>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#gear">器材观测</a></li>
+          <li><a href="#news">星讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#works">银河地景拍摄</a></li>
+          <li><a href="#works">深空成像项目</a></li>
+          <li><a href="#gear">器材实测报告</a></li>
+          <li><a href="#contact">观星活动策划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul>
+          <li><a href="#contact">活动预约</a></li>
+          <li><a href="#contact">影像授权</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星空丶天美 影像工作室 · 保留所有权利</span>
+      <span>星空摄影 · 天文观测 · 深空成像</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">星空丶天美团队信息</h3>
+    <p>星空丶天美成立于 2019 年，目前拥有 18 名成员，覆盖星空拍摄、深空后期、观测指导与器材测试等方向。团队长期驻扎在暗夜条件稳定的观测点，累计拍摄超过 1,800 个夜晚。</p>
+    <p>如果你希望与星空丶天美合作开展观星活动、器材评测或影像授权，欢迎通过页面的订阅入口留下联系方式。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) current = sec; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.innerHTML = '♥ 点赞 ' + num;
+      showToast(liked ? '已为这件作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var noResult = document.getElementById('noResult');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || card.dataset.cat === cat;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter(btn.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){ applyFilter(document.querySelector('.filter-btn.active').dataset.filter); showToast('请输入关键词'); return; }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    showToast(visible ? '找到 ' + visible + ' 件相关作品' : '没有找到匹配内容');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }});
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  var formNote = document.getElementById('formNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      formNote.textContent = '请输入有效的邮箱地址，我们会在观测窗口开启前通知你。';
+      formNote.style.color = '#ffd9a8';
+      return;
+    }
+    formNote.textContent = '订阅成功，星空丶天美已记录你的邮箱，下一次暗夜窗口将优先通知。';
+    formNote.style.color = '#b9e6c6';
+    ctaForm.reset();
+    showToast('订阅成功');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); },
+        function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 团队信息弹窗 */
+  var modal = document.getElementById('infoModal');
+  document.getElementById('openModalBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
